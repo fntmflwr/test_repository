@@ -16,5 +16,8 @@ public class Main {
 
         int a = 6;
         System.out.println(a);
+
+        int b = 4;
+        System.out.println(a+b);
     }
 }
