@@ -10,6 +10,8 @@ public class Main {
 
         if (1 > 2){
             System.out.println("Hi");
+        }else {
+            System.out.println("Bye");
         }
     }
 }
