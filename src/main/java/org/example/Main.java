@@ -13,5 +13,8 @@ public class Main {
         }else {
             System.out.println("Bye");
         }
+
+        int a = 6;
+        System.out.println(a);
     }
 }
