@@ -7,5 +7,9 @@ public class Main {
         System.out.println("Hello World");
         System.out.println("Bye bye World");
         System.out.println("Hello Vitalii Sergeevich");
+
+        if (1 > 2){
+            System.out.println("Hi");
+        }
     }
 }
