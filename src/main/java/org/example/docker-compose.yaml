@@ -1,0 +1,6 @@
+services:
+  hello_world:
+    container_name: hello_world
+    build:
+      context: .
+      dockerfile: Dockerfile
